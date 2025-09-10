@@ -1,9 +1,3 @@
-/**
- *
- * project name     : pdf summarizer
- * project author   : mindula dilthushan
- *
- */
 import './App.css';
 import PdfSummarizer from "./pages/PdfSummarizer";
 
