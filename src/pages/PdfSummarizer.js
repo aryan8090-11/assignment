@@ -139,7 +139,7 @@ const PdfSummarizer = () => {
 
       <div className="footer">
         <div className="footer-text">
-          Developed by <a href="#" target="_blank" rel="noreferrer">Aryan Srivastava</a>
+          Developed by <a href="https://github.com/aryan8090-11/" target="_blank" rel="noopener noreferrer">Aryan Srivastava</a>
         </div>
       </div>
     </div>
